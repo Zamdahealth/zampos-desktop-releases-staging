@@ -1,10 +1,10 @@
 {
-  "version": "1.3.2",
-  "notes": "zamdahealth version 1.3.2",
+  "version": "1.3.3",
+  "notes": "zamdahealth version 1.3.3",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZXRFYnlRRjhtZkJCZ3prZ1NLdE5Yc2R1RmZZRzBScUE4blgveG1aY1Y0dEtlb09RVUhmN2NvL0hWOTZNRWNpUGUzd2pEVlpncEZoZkZuUGMra1FQbmt0dVE5djY0UUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NjgyNjQ2CWZpbGU6emFtZGFoZWFsdGgtcG9zLWRlc2t0b3Atc3RnXzEuMy4yX3g2NC1zZXR1cC5leGUKTFRRZGd2NU02RnZmd1BodUl1SnpiTWZ6aTVvekdjNVYyM3NYbWwxamtWQnBSSU9jRk5CejROdXpSOC8vdW05UnRMNEJwUUhydCszcEUxMEwvOW14Qnc9PQo=",
-      "url": "https://staging.zampos-desktop.zamdahealth.com/zamdahealth-pos-desktop-stg_1.3.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZXRFYnlRRjhtZlB3UDFnZGlwaVg2OVBVeXJnaHpKZ0NvRkh2d09OeHordlQ3b2NtMlRyMGs5Qk10dStINitkMzZFc2Y5ZGMrSndrUGp3T1lWVGN6cGtYQ0JiRmdZNHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE1MTEzCWZpbGU6emFtZGFoZWFsdGgtcG9zLWRlc2t0b3Atc3RnXzEuMy4zX3g2NC1zZXR1cC5leGUKbW1VNlloU2MzN0dxOVN2K1g2ZHlWem50aEl0bWkwZ1FGWm5MVU5iMDhVSUx0Zk1HbFBoZjJSOEtFV3JTcWpmTk5WdkU2RHpoNGNPS3J3MUJuc3JpQ2c9PQo=",
+      "url": "https://staging.zampos-desktop.zamdahealth.com/zamdahealth-pos-desktop-stg_1.3.3_x64-setup.exe"
     }
   }
 }
